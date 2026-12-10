@@ -18,14 +18,16 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Install ImageMagick
-        run: sudo apt-get update && sudo apt-get install -y imagemagick
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y imagemagick || sudo apt-get install -y graphicsmagick-imagemagick-compat
 
       - name: Optimize images
         run: |
           for img in *.jpg *.jpeg *.webp *.png; do
             [ -f "$img" ] || continue
             echo "Optimizing $img"
-            magick "$img" -resize '1400x>' -quality 75 -strip "$img"
+            magick "$img" -resize '1400x>' -quality 75 -strip "$img" || convert "$img" -resize '1400x>' -quality 75 -strip "$img"
           done
 
       - name: Commit optimized images
