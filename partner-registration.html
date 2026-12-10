@@ -14,10 +14,18 @@
     .site-header { background: var(--navy); color: var(--white); padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
     .logo { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; color: var(--gold-light); text-decoration: none; }
     .logo span { color: var(--white); }
-    .container { max-width: 720px; margin: 2rem auto; padding: 0 1.5rem 4rem; }
-    .hero { text-align: center; margin-bottom: 2rem; }
+    .container { max-width: 900px; margin: 2rem auto; padding: 0 1.5rem 4rem; }
+    .hero { text-align: center; margin-bottom: 1.5rem; }
     .hero h1 { font-size: 2.2rem; color: var(--navy); margin-bottom: 0.5rem; }
     .hero p { color: #5A6577; }
+    .flyer-wrap { text-align: center; margin-bottom: 2rem; }
+    .flyer-wrap img { max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+    .download-link { display: inline-block; margin-top: 0.75rem; color: var(--gold); font-weight: 600; text-decoration: none; }
+    .vessels { text-align: center; margin: 2rem 0; padding: 1.5rem; background: #fff; border-radius: 12px; border: 1px solid #E5E0D8; }
+    .vessels h2 { font-size: 1.4rem; color: var(--navy); margin-bottom: 1rem; }
+    .vessel-links { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; }
+    .vessel-links a { background: #f8f5f0; color: var(--navy); padding: 0.5rem 1rem; border-radius: 6px; text-decoration: none; font-size: 0.9rem; }
+    .vessel-links a.primary { background: var(--gold); font-weight: 600; }
     .form-card { background: var(--white); border-radius: 12px; padding: 2rem; box-shadow: 0 4px 20px rgba(10,22,40,0.06); border: 1px solid #E5E0D8; }
     .field { margin-bottom: 1.25rem; }
     label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.35rem; color: var(--navy); }
@@ -28,7 +36,10 @@
     .note { font-size: 0.8rem; color: #5A6577; margin-top: 1.5rem; text-align: center; }
     .success { display: none; text-align: center; padding: 2rem; }
     .success.visible { display: block; }
-    .flyer { max-width: 100%; height: auto; border-radius: 12px; margin-bottom: 1rem; box-shadow: 0 4px 20px rgba(0,0,0,0.15); }
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.7rem; }
+      .vessel-links a { font-size: 0.8rem; padding: 0.4rem 0.75rem; }
+    }
   </style>
 </head>
 <body>
@@ -41,7 +52,26 @@
       <h1>Exclusive Concierge Partner Registration</h1>
       <p>Hotel & Concierge Partnership Brief · NYE 2026 and ongoing</p>
     </div>
-    
+
+    <div class="flyer-wrap">
+      <img src="nye-flyer.jpg" alt="NYE 2026 Partnership Flyer">
+      <a href="nye-flyer.jpg" download="GoldenYachts-NYE-2026-Flyer.jpg" class="download-link">Download Flyer</a>
+    </div>
+
+    <div class="vessels">
+      <h2>View Available Vessels</h2>
+      <div class="vessel-links">
+        <a href="index.html" class="primary">All Vessels</a>
+        <a href="sunreef-70-reservation.html">Sunreef 70</a>
+        <a href="65-numarine-2018-reservation.html">65' Numarine</a>
+        <a href="53-veya-reservation.html">53' Veya</a>
+        <a href="50-fountaine-pajot-2023-happy-place-reservation.html">Happy Place</a>
+        <a href="50-peach-paradise-sail-cat-reservation.html">Peach Paradise</a>
+        <a href="40-vandutch-reservation.html">40' VanDutch</a>
+        <a href="87-ferretti-top-shelf-reservation.html">87' Ferretti</a>
+      </div>
+    </div>
+
     <div class="form-card" id="formCard">
       <form id="partnerForm" onsubmit="return handlePartnerSubmit(event)">
         <div class="field">
