@@ -73,7 +73,7 @@
     </div>
 
     <div class="form-card" id="formCard">
-      <form id="partnerForm" action="https://formspree.io/f/mzegebpb" method="POST">
+      <form id="partnerForm">
         <input type="hidden" name="_subject" value="New Partner Registration">
         <div class="field">
           <label for="company">Company / Hotel / Concierge Name *</label>
@@ -135,5 +135,24 @@
       return false;
     }
   </script>
+
+<script>
+window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+document.addEventListener('DOMContentLoaded', function() {
+  const form = document.getElementById('partnerForm');
+  if (form) {
+    formspree('initForm', { formElement: form, formId: 'mzegebpb' });
+    form.addEventListener('submit', function(e) {
+      setTimeout(function() {
+        document.getElementById('formCard').style.display = 'none';
+        document.getElementById('success').classList.add('visible');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, 800);
+    });
+  }
+});
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
 </body>
 </html>
