@@ -1,7 +1,7 @@
 name: Monitor 404s
 on:
   schedule:
-    - cron: '0 */6 * * *'  # Every 6 hours
+    - cron: '0 12 * * *'  # Every 6 hours
   workflow_dispatch:
 jobs:
   check:
