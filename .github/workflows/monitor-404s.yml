@@ -1,0 +1,37 @@
+name: Monitor 404s
+on:
+  schedule:
+    - cron: '0 */6 * * *'  # Every 6 hours
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check all pages
+        run: |
+          BASE="https://ownersadvocate20-design.github.io/goldenyachtsco"
+          PAGES=(
+            ""
+            "40-vandutch-reservation.html"
+            "50-fountaine-pajot-2023-happy-place-reservation.html"
+            "50-peach-paradise-sail-cat-reservation.html"
+            "53-veya-reservation.html"
+            "65-numarine-2018-reservation.html"
+            "87-ferretti-top-shelf-reservation.html"
+            "sunreef-70-reservation.html"
+            "partner-registration.html"
+          )
+          FAILED=0
+          for page in "${PAGES[@]}"; do
+            url="$BASE/$page"
+            code=$(curl -sI -o /dev/null -w "%{http_code}" "$url")
+            if [ "$code" != "200" ]; then
+              echo "::error::404 or error on $url (status $code)"
+              FAILED=1
+            else
+              echo "OK $url"
+            fi
+          done
+          if [ $FAILED -eq 1 ]; then
+            exit 1
+          fi
