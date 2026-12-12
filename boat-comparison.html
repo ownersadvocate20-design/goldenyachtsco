@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boat Comparison — GoldenYachts.co</title>
+<meta name="description" content="Compare yachts available for charter from GoldenYachts.co. Length, capacity, and starting rates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --gold: #C9A227; --gold-light: #E8D48B; --navy: #0A1628; --cream: #F8F5F0; --white: #FFFFFF; --text: #1A1A1A; --text-muted: #5A6577; --border: #E5E0D8; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; }
+h1, h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; }
+.site-header { background: var(--navy); color: var(--white); padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+.logo { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 600; color: var(--gold-light); text-decoration: none; }
+.logo span { color: var(--white); font-weight: 400; }
+.header-meta a { color: var(--gold-light); text-decoration: none; }
+.fleet-bar { background: #13233A; padding: 0.55rem 1rem; overflow-x: auto; white-space: nowrap; text-align: center; }
+.fleet-bar-inner { display: inline-flex; align-items: center; gap: 0.45rem; }
+.fleet-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-light); margin-right: 0.35rem; font-weight: 600; }
+.fleet-bar a { color: rgba(255,255,255,0.78); font-size: 0.78rem; padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); text-decoration: none; }
+.fleet-bar a.active, .fleet-bar a:hover { background: rgba(201,162,39,0.2); color: var(--gold-light); }
+.hero { background: linear-gradient(135deg, var(--navy) 0%, #1A3A5C 100%); color: var(--white); padding: 2.5rem 1.5rem; text-align: center; }
+.hero h1 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+.container { max-width: 1000px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+table { width: 100%; border-collapse: collapse; background: var(--white); border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(10,22,40,0.06); }
+th, td { padding: 0.85rem 1rem; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+th { background: var(--navy); color: var(--white); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+tr:hover td { background: #faf8f5; }
+a.book { color: var(--navy); font-weight: 600; text-decoration: none; background: var(--gold); padding: 0.3rem 0.7rem; border-radius: 6px; font-size: 0.8rem; }
+a.book:hover { background: var(--gold-light); }
+.site-footer { background: var(--navy); color: rgba(255,255,255,0.7); padding: 2rem 1.5rem; text-align: center; font-size: 0.8rem; }
+.site-footer a { color: var(--gold-light); margin: 0 0.4rem; text-decoration: none; }
+@media (max-width: 700px) { table { font-size: 0.8rem; } th, td { padding: 0.6rem 0.5rem; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html" class="logo">GoldenYachts<span>.co</span></a>
+  <div class="header-meta"><a href="tel:+15613808010">(561) 380-8010</a></div>
+</header>
+<nav class="fleet-bar">
+  <div class="fleet-bar-inner">
+    <span class="fleet-label">Fleet:</span>
+    <a href="index.html">All Yachts</a>
+    <a href="sunreef-70-reservation.html">70' Sunreef</a>
+    <a href="65-numarine-2018-reservation.html">65' Numarine</a>
+    <a href="53-veya-reservation.html">53' Veya</a>
+    <a href="50-fountaine-pajot-2023-happy-place-reservation.html">Happy Place</a>
+    <a href="50-peach-paradise-sail-cat-reservation.html">Peach Paradise</a>
+    <a href="40-vandutch-reservation.html">40' VanDutch</a>
+    <a href="87-ferretti-top-shelf-reservation.html">87' Ferretti</a>
+    <a href="general-inquiry.html">125' Ferretti / Other</a>
+    <a href="boat-comparison.html" class="active">Compare</a>
+  </div>
+</nav>
+<section class="hero">
+  <h1>Boat Comparison</h1>
+  <p>Compare length, capacity, and starting rates. Add-ons and catering confirmed after selection.</p>
+</section>
+<div class="container">
+<table>
+  <thead>
+    <tr>
+      <th>Yacht</th>
+      <th>Length</th>
+      <th>Guests</th>
+      <th>4 Hours</th>
+      <th>6 Hours</th>
+      <th>8 Hours</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>70' 2026 Sunreef Power Catamaran</td><td>70 ft</td><td>13</td><td>$7,800</td><td>$9,000</td><td>$10,200</td><td><a class="book" href="sunreef-70-reservation.html">Book</a></td></tr>
+    <tr><td>87' Ferretti 'Top Shelf'</td><td>87 ft</td><td>13</td><td>$5,500</td><td>$7,000</td><td>$8,500</td><td><a class="book" href="87-ferretti-top-shelf-reservation.html">Book</a></td></tr>
+    <tr><td>65' Numarine 2018</td><td>65 ft</td><td>13</td><td>$3,200</td><td>$4,100</td><td>$5,000</td><td><a class="book" href="65-numarine-2018-reservation.html">Book</a></td></tr>
+    <tr><td>53' Veya</td><td>53 ft</td><td>12</td><td>$4,200</td><td>$5,200</td><td>$6,150</td><td><a class="book" href="53-veya-reservation.html">Book</a></td></tr>
+    <tr><td>50' Happy Place</td><td>50 ft</td><td>12</td><td>$2,800</td><td>$3,500</td><td>$4,200</td><td><a class="book" href="50-fountaine-pajot-2023-happy-place-reservation.html">Book</a></td></tr>
+    <tr><td>50' Peach Paradise Sail Cat</td><td>50 ft</td><td>13</td><td>$2,000</td><td>$2,600</td><td>$3,200</td><td><a class="book" href="50-peach-paradise-sail-cat-reservation.html">Book</a></td></tr>
+    <tr><td>40' VanDutch</td><td>40 ft</td><td>8</td><td>$2,300</td><td>$3,000</td><td>$3,700</td><td><a class="book" href="40-vandutch-reservation.html">Book</a></td></tr>
+    <tr><td>125' Ferretti Neverblue / Other</td><td>125'+</td><td>13+</td><td colspan="3">Custom quote</td><td><a class="book" href="general-inquiry.html">Inquire</a></td></tr>
+  </tbody>
+</table>
+<p style="text-align:center; font-size:0.85rem; color:#5A6577; margin-top:1rem;">Rates are base charter fees. Add-ons, catering, and gratuity confirmed separately. Subject to availability.</p>
+</div>
+<footer class="site-footer">
+  <a href="index.html">Fleet Overview</a> ·
+  <a href="https://linktr.ee/captaindyachts" target="_blank" rel="noopener">Linktree</a> ·
+  <a href="tel:+17574096813">(757) 409-6813</a>
+</footer>
+</body>
+</html>

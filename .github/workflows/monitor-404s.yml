@@ -21,6 +21,7 @@ jobs:
             "sunreef-70-reservation.html"
             "partner-registration.html"
             "general-inquiry.html"
+            "boat-comparison.html"
             "liability-waiver.pdf"
           )
           FAILED=0
