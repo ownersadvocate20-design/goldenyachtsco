@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>General Charter Inquiry — GoldenYachts.co</title>
+<meta name="description" content="Request a quote for the 125' Ferretti Custom Line Neverblue or any other yacht from 40' to 125'+. Fleet is continuously updated.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root { --gold: #C9A227; --gold-light: #E8D48B; --gold-dark: #A8841A; --navy: #0A1628; --navy-light: #13233A; --ocean: #1A3A5C; --cream: #F8F5F0; --white: #FFFFFF; --text: #1A1A1A; --text-muted: #5A6577; --border: #E5E0D8; --success: #2D6A4F; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--text); line-height: 1.6; }
+h1, h2, h3, .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; }
+a { color: var(--gold-dark); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.site-header { background: var(--navy); color: var(--white); padding: 1rem 1.5rem; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; border-bottom: 1px solid rgba(201, 162, 39, 0.25); }
+.logo { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 600; letter-spacing: 0.04em; color: var(--gold-light); text-decoration: none; }
+.logo span { color: var(--white); font-weight: 400; }
+.header-meta { font-size: 0.8rem; color: rgba(255,255,255,0.7); display: flex; gap: 1.25rem; align-items: center; }
+.header-meta a { color: var(--gold-light); }
+.fleet-bar { background: var(--navy-light); border-bottom: 1px solid rgba(201, 162, 39, 0.2); padding: 0.55rem 1rem; overflow-x: auto; white-space: nowrap; text-align: center; }
+.fleet-bar-inner { display: inline-flex; align-items: center; gap: 0.45rem; }
+.fleet-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold-light); margin-right: 0.35rem; font-weight: 600; }
+.fleet-bar a { color: rgba(255,255,255,0.78); font-size: 0.78rem; padding: 0.3rem 0.7rem; border-radius: 999px; border: 1px solid rgba(255,255,255,0.12); text-decoration: none; }
+.fleet-bar a.active, .fleet-bar a:hover { background: rgba(201,162,39,0.2); color: var(--gold-light); border-color: rgba(201,162,39,0.4); }
+.hero { background: linear-gradient(135deg, var(--navy) 0%, var(--ocean) 100%); color: var(--white); padding: 2.5rem 1.5rem; text-align: center; }
+.hero-badge { display: inline-block; background: rgba(201,162,39,0.15); border: 1px solid rgba(201,162,39,0.35); color: var(--gold-light); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; padding: 0.35rem 0.9rem; border-radius: 999px; margin-bottom: 1rem; }
+.hero h1 { font-size: clamp(1.8rem, 4.5vw, 2.6rem); margin-bottom: 0.5rem; }
+.hero p { opacity: 0.85; max-width: 640px; margin: 0 auto; font-weight: 300; }
+.hero-stats { display: flex; justify-content: center; gap: 1.5rem; margin-top: 1rem; flex-wrap: wrap; font-size: 0.85rem; }
+.hero-stats strong { color: var(--gold-light); }
+.gallery-wrap { max-width: 900px; margin: 1.5rem auto; padding: 0 1rem; }
+.gallery-wrap img { width: 100%; border-radius: 12px; box-shadow: 0 8px 30px rgba(10,22,40,0.15); }
+.container { max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.form-card { background: var(--white); border-radius: 12px; padding: 1.75rem; border: 1px solid var(--border); box-shadow: 0 4px 20px rgba(10,22,40,0.06); }
+.form-section { margin-bottom: 1.5rem; }
+.section-title { font-size: 1.25rem; margin-bottom: 0.35rem; color: var(--navy); }
+.section-desc { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem; }
+@media (max-width: 600px) { .field-row { grid-template-columns: 1fr; } }
+.field { display: flex; flex-direction: column; }
+.field label { font-size: 0.8rem; font-weight: 600; margin-bottom: 0.3rem; color: var(--navy); }
+.field input, .field select, .field textarea { padding: 0.7rem 0.85rem; border: 1px solid var(--border); border-radius: 8px; font-size: 0.95rem; font-family: inherit; }
+.field textarea { min-height: 100px; resize: vertical; }
+.cta-btn { display: block; width: 100%; background: var(--gold); color: var(--navy); padding: 0.9rem 1rem; border: none; border-radius: 8px; font-weight: 600; font-size: 1rem; cursor: pointer; text-align: center; }
+.cta-btn:hover { background: var(--gold-light); }
+.success-panel { display: none; text-align: center; padding: 2rem 1rem; }
+.success-panel.visible { display: block; }
+.success-icon { font-size: 2.5rem; color: var(--success); margin-bottom: 0.5rem; }
+.site-footer { background: var(--navy); color: rgba(255,255,255,0.7); padding: 2rem 1.5rem; text-align: center; font-size: 0.8rem; }
+.site-footer a { color: var(--gold-light); margin: 0 0.4rem; text-decoration: none; }
+.note { background: #f8f5f0; border: 1px solid #e5e0d8; border-radius: 8px; padding: 1rem; margin: 1rem 0; font-size: 0.9rem; color: #1a3a5c; }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html" class="logo">GoldenYachts<span>.co</span></a>
+  <div class="header-meta">
+    <a href="tel:+15613808010">(561) 380-8010</a>
+  </div>
+</header>
+<nav class="fleet-bar" aria-label="Fleet">
+  <div class="fleet-bar-inner">
+    <span class="fleet-label">Fleet:</span>
+    <a href="index.html">All Yachts</a>
+    <a href="sunreef-70-reservation.html">Sunreef 70</a>
+    <a href="65-numarine-2018-reservation.html">65' Numarine</a>
+    <a href="53-veya-reservation.html">53' Veya</a>
+    <a href="50-fountaine-pajot-2023-happy-place-reservation.html">Happy Place</a>
+    <a href="50-peach-paradise-sail-cat-reservation.html">Peach Paradise</a>
+    <a href="40-vandutch-reservation.html">40' VanDutch</a>
+    <a href="87-ferretti-top-shelf-reservation.html">87' Ferretti</a>
+    <a href="general-inquiry.html" class="active">General Inquiry</a>
+  </div>
+</nav>
+<section class="hero">
+  <div class="hero-badge">GoldenYachts.co</div>
+  <h1>125' Ferretti Custom Line Neverblue</h1>
+  <p>Flagship motor yacht for private charters in Miami. Ideal for sunset cruises, sandbar parties, celebrations, and corporate events on Biscayne Bay.</p>
+  <div class="hero-stats">
+    <span><strong>125 ft</strong> · Motor yacht</span>
+    <span>Up to <strong>13 guests</strong></span>
+    <span>USCG-licensed crew</span>
+  </div>
+</section>
+<div class="gallery-wrap">
+  <img src="125-ferretti-neverblue.jpg" alt="125' Ferretti Custom Line Neverblue underway in Miami">
+</div>
+<div style="background:#f8f5f0; padding:1rem 1.5rem; text-align:center; font-size:0.95rem; color:#1a3a5c; border-bottom:1px solid #e5e0d8;">
+  <strong>Boats from 40'–125'+ available.</strong> Fleet is continuously updated — use this form for the Neverblue or any yacht not shown on the site.
+</div>
+<div class="container">
+  <div class="form-card" id="requestForm">
+    <form id="charterForm">
+      <input type="hidden" name="_subject" value="General Charter Inquiry — 125' Ferretti Neverblue or Other">
+      <input type="hidden" name="vessel" value="General Inquiry / 125' Ferretti Neverblue">
+      <div class="form-section">
+        <h2 class="section-title">Your Details</h2>
+        <p class="section-desc">We’ll confirm availability and send a custom quote — typically within minutes (8am–10pm ET).</p>
+        <div class="field-row">
+          <div class="field"><label for="name">Full Name *</label><input type="text" id="name" name="name" required placeholder="Your name"></div>
+          <div class="field"><label for="email">Email *</label><input type="email" id="email" name="email" required placeholder="you@email.com"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="phone">Phone / WhatsApp *</label><input type="tel" id="phone" name="phone" required placeholder="+1 (757) 000-0000"></div>
+          <div class="field"><label for="guests">Number of Guests *</label><input type="number" id="guests" name="guests" min="1" max="20" required placeholder="Up to 13+"></div>
+        </div>
+      </div>
+      <div class="form-section">
+        <h2 class="section-title">Charter Request</h2>
+        <div class="field-row">
+          <div class="field"><label for="date">Preferred Date *</label><input type="date" id="date" name="date" required></div>
+          <div class="field"><label for="duration">Duration</label>
+            <select id="duration" name="duration">
+              <option value="4 hours">4 Hours</option>
+              <option value="6 hours">6 Hours</option>
+              <option value="8 hours">8 Hours (Full Day)</option>
+              <option value="custom">Custom / Multi-day</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="vessel_request">Yacht Requested</label>
+          <select id="vessel_request" name="vessel_request">
+            <option value="125' Ferretti Custom Line Neverblue">125' Ferretti Custom Line Neverblue</option>
+            <option value="Other — boat not shown">Other — boat not shown (describe below)</option>
+            <option value="General request / flexible">General request / flexible on size</option>
+          </select>
+        </div>
+        <div class="field" style="margin-top:1rem;">
+          <label for="notes">Notes / Special Requests</label>
+          <textarea id="notes" name="notes" placeholder="Describe the yacht size, type, or any special requests (catering, jet ski, celebration, etc.)"></textarea>
+        </div>
+      </div>
+      <div class="form-section" style="margin-top:1.5rem; padding:1rem; background:#f8f5f0; border-radius:8px; border:1px solid #e5e0d8;">
+        <h2 class="section-title">Liability Waiver</h2>
+        <p style="font-size:0.85rem; color:#5A6577; margin-bottom:0.75rem;">By submitting this request I acknowledge that yacht charters involve inherent risks. I agree that the Owner, captain, crew, and GoldenYachts.co are not liable for personal injury, loss of property, or other damages except in cases of gross negligence. I confirm that all guests will follow the captain’s safety instructions.</p>
+        <label style="display:flex; align-items:flex-start; gap:0.5rem; font-size:0.9rem;">
+          <input type="checkbox" name="waiver" required style="margin-top:0.2rem;">
+          <span>I have read and agree to the liability waiver *</span>
+        </label>
+      </div>
+      <button type="submit" class="cta-btn">Request Quote</button>
+      <p style="text-align:center; font-size:0.8rem; color:var(--text-muted); margin-top:0.85rem;">No commitment. Subject to yacht & USCG-licensed captain & crew availability.</p>
+    </form>
+    <div class="success-panel" id="successPanel">
+      <div class="success-icon">✓</div>
+      <h2>Inquiry Received</h2>
+      <p>Thank you. Our concierge team is reviewing your request for the 125' Ferretti Neverblue or other yacht and will send a custom quote shortly. Reach us anytime at <a href="tel:+15613808010">(561) 380-8010</a>.</p>
+      <a href="index.html" class="cta-btn" style="display:inline-block; width:auto; padding:0.75rem 1.5rem; margin-top:1rem;">Browse All Yachts</a>
+    </div>
+  </div>
+</div>
+<div style="text-align:center; padding:1rem; background:#f8f5f0; border-top:1px solid #e5e0d8; font-size:0.9rem;">
+  <a href="https://ownersadvocate20-design.github.io/goldenyachtsco/partner-registration.html" style="color:#1a3a5c; font-weight:600;">Exclusive Concierge Partner Registration →</a>
+</div>
+<footer class="site-footer">
+  <a href="index.html">Fleet Overview</a> ·
+  <a href="https://linktr.ee/captaindyachts" target="_blank" rel="noopener">Linktree</a> ·
+  <a href="tel:+17574096813">(757) 409-6813</a>
+  <p style="margin-top:0.75rem;">Golden Yacht Charters · Miami Beach Marina, FL · All charters subject to vessel & USCG-licensed captain & crew availability</p>
+</footer>
+<script>
+window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+document.addEventListener('DOMContentLoaded', function() {
+  const form = document.getElementById('charterForm');
+  if (form) {
+    formspree('initForm', { formElement: form, formId: 'mzegebpb' });
+    form.addEventListener('submit', function(e) {
+      setTimeout(function() {
+        const success = document.getElementById('successPanel');
+        if (success) {
+          form.style.display = 'none';
+          success.classList.add('visible');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      }, 800);
+    });
+  }
+  const today = new Date().toISOString().split('T')[0];
+  const dateEl = document.getElementById('date');
+  if (dateEl) dateEl.min = today;
+});
+</script>
+<script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+</body>
+</html>

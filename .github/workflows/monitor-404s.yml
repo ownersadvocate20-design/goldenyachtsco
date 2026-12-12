@@ -20,6 +20,7 @@ jobs:
             "87-ferretti-top-shelf-reservation.html"
             "sunreef-70-reservation.html"
             "partner-registration.html"
+            "general-inquiry.html"
           )
           FAILED=0
           for page in "${PAGES[@]}"; do
