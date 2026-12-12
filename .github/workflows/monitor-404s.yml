@@ -21,6 +21,7 @@ jobs:
             "sunreef-70-reservation.html"
             "partner-registration.html"
             "general-inquiry.html"
+            "liability-waiver.pdf"
           )
           FAILED=0
           for page in "${PAGES[@]}"; do
