@@ -134,7 +134,14 @@ a:hover { text-decoration: underline; }
           <textarea id="notes" name="notes" placeholder="Describe the yacht size, type, or any special requests (catering, jet ski, celebration, etc.)"></textarea>
         </div>
       </div>
-      <button type="submit" class="cta-btn">Request Quote</button>
+      
+<div id="estimateBox" style="background:#f8f5f0; border:1px solid #e5e0d8; border-radius:8px; padding:1rem; margin:1rem 0; text-align:center;">
+  <div style="font-size:0.8rem; color:#5A6577; text-transform:uppercase; letter-spacing:0.05em;">Estimated Charter Rate</div>
+  <div id="estimateAmount" style="font-size:1.6rem; font-weight:600; color:#0A1628; margin:0.25rem 0;">Select duration</div>
+  <div style="font-size:0.8rem; color:#5A6577;">Add-ons and catering will be confirmed once you make final selections. Gratuity not included.</div>
+</div>
+
+<button type="submit" class="cta-btn">Request Quote</button>
       <p style="text-align:center; font-size:0.8rem; color:var(--text-muted); margin-top:0.85rem;">
 <p style="text-align:center; font-size:0.8rem; color:#5A6577; margin-top:0.5rem;">
   <a href="liability-waiver.pdf" target="_blank" rel="noopener" style="color:#A8841A; font-weight:600;">View & complete the Liability Waiver</a> — required before final quote and deposit.
@@ -181,5 +188,26 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 </script>
 <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
+
+<script>
+(function() {
+  const rates = {"4":0,"6":0,"8":0};
+  const durationEl = document.getElementById('duration') || document.querySelector('select[name="duration"]');
+  const amountEl = document.getElementById('estimateAmount');
+  if (!durationEl || !amountEl) return;
+  function update() {
+    const val = durationEl.value || '';
+    const hours = val.includes('4') ? '4' : val.includes('6') ? '6' : val.includes('8') ? '8' : null;
+    if (hours && rates[hours]) {
+      amountEl.textContent = '$' + rates[hours].toLocaleString();
+    } else {
+      amountEl.textContent = 'Custom quote';
+    }
+  }
+  durationEl.addEventListener('change', update);
+  update();
+})();
+</script>
+
 </body>
 </html>
